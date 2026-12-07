@@ -104,7 +104,7 @@
   {
     "id": "instagram-18114522011617672",
     "instagram_media_id": "18114522011617672",
-    "image": "assets/instagram/18114522011617672.jpg",
+    "image": "assets/manual/IG-Gallery-placeholder.png",
     "alt": "Instagram post shared by the art education community",
     "source": "Instagram mention",
     "label": "@theartofed",
@@ -116,11 +116,11 @@
     "media_type": "VIDEO",
     "timestamp": "2026-12-03T01:07:18+0000",
     "source_image_url": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/941530442_18007226226040128_7984404928958918932_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=lWJOv14Y58UQ7kNvwGQQ2ef&_nc_oc=AdpFHY_YV1TzvO1RiP4Hzl0gE8P65ipjXrMMmPO2E7OsvHvJ5dhZmrK5gembvw7xWNQ&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=bYg2OYXXkrsdX3ZQtk2uSA&_nc_tpa=Q5bMBQJkqxQyMu2B4qg0OKcDF9PGEKUAEGfEKE9mHzSafFCdmvXukoJOU_7hHVzWGT60yi8NFgKYKeXM3A&_nc_ct=RQosPBUKFQ4AAAA&oh=00_AQVdKIY8c4iQnX-AyoOezVikyAqJwhTSO8lu0Xg_ANrZhA&oe=6B16A88F",
-    "image_kind": "image"
+    "image_kind": "fallback"
   },
   {
     "id": "18114522011617672",
-    "image": "assets/instagram/18114522011617672.jpg",
+    "image": "assets/manual/IG-Gallery-placeholder.png",
     "source_image_url": "https://scontent-sjc3-1.cdninstagram.com/o1/v/t2/f2/m86/AQNmshkhwgIIcwKHDEDFrT0h4EdyRukDyzNesNKeB9FRIRfuqS45_Vzx5mSq4tYVuubzqUypl4c0mtJrI6nEEr7atPdlpVvm5LeswXw.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=Ji5yFj8fb5AQ7kNvwG-AoZR&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNjcyLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE0OTI4NzI3NDE3MjIzOCwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=ff96a409ceacc64c&_nc_vs=HBkcFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9ENDc4RUExQ0Y2NkU0NzNGOEREOTc4RjQxNzJDQkY3N192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmnL3Gu6nRigQVAigCQzMsF0AQAAAAAAAAGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=yvZyEdR0FjiLGCCVUtEIng&edm=AEVBmj4EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxCqn0VnXu_JQG1XjMNphA6E4RJpHsRG7xsq8x2EHhVmVvNSBbe6XuVVNVSJ_IOsLaaIvsVWaiEhh9xDNRrjZePQ6pgN8CShMuVOi8ehKooMDJMNA5iYpLLfrMZkQlG1PTxl&oh=00_AQUvj6ZNeVXprCMX8LtzTzXN19eEHbpWssTxEDD_nZdWqw&oe=6B135ECB",
     "alt": "\ud83c\udfa8 Calling all art teacher friends! \ud83c\udf84\ud83c\udf81\n\nThe Art of Education Community is hosting its December 2026 Holiday Giveaway Extravaganza! There are exciting giveaways, free resources, art ",
     "source": "Instagram community post",
@@ -135,7 +135,7 @@
     "media_type": "VIDEO",
     "permalink": "https://www.instagram.com/reel/Dgd6MbGxCod/",
     "timestamp": "2026-12-03T01:07:18+0000",
-    "image_kind": "video-thumbnail"
+    "image_kind": "fallback"
   },
   {
     "id": "instagram-18481928503143582",
