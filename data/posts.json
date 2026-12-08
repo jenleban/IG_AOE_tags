@@ -53,7 +53,7 @@
   {
     "id": "instagram-18102988826432373",
     "instagram_media_id": "18102988826432373",
-    "image": "assets/instagram/18102988826432373.jpg",
+    "image": "assets/manual/IG-Gallery-placeholder.png",
     "alt": "Instagram post shared by the art education community",
     "source": "Instagram mention",
     "label": "@theartofed",
@@ -65,7 +65,7 @@
     "media_type": "VIDEO",
     "timestamp": "2026-12-03T20:54:02+0000",
     "source_image_url": "https://scontent-dfw6-2.cdninstagram.com/v/t51.71878-15/941693390_2272901263273368_5263953887194168941_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=6kLoV4VjbAMQ7kNvwF5Cwza&_nc_oc=AdrW5iDSdO5s-p0rXkyEJpVaFdNwaInQzkf-joRzfMusv6YB9Pf-aN85traUYEM2sYk&_nc_zt=23&_nc_ht=scontent-dfw6-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=RbIMqEByPcUvjDRKmHPx_Q&_nc_tpa=Q5bMBQIRDgGDdBbSx8bmZRUMt0qlR2p7cZ3vwW8a4n_IcfPc5X_qD5Rbq120JtKsbqHh6ZNBo4IiXVhrMg&_nc_ct=RQosPBUKFQoAAAA&oh=00_AQXroK6lTzNqrxSToyGfd6VWaqbK7Quf0wIyxFpLxikDGA&oe=6B17AE93",
-    "image_kind": "image"
+    "image_kind": "fallback"
   },
   {
     "id": "instagram-18227833549337687",
